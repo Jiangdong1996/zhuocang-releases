@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "endpoint": "https://zhuocang-chat-guest.chat-guest-service.workers.dev/session",
+  "accountEnabled": true,
+  "accountEndpoint": "https://zhuocang-chat-guest.chat-guest-service.workers.dev/account"
+}
