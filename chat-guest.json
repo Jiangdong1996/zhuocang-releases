@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "endpoint": "https://zhuocang-chat-guest.chat-guest-service.workers.dev/session",
+  "endpoint": "https://1255625708-gkh7e8p1i5.ap-guangzhou.tencentscf.com/session",
   "accountEnabled": true,
   "accountEndpoint": "https://zhuocang-chat-guest.chat-guest-service.workers.dev/account"
 }
